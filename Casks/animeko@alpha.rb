@@ -1,8 +1,8 @@
 cask "animeko@alpha" do
   arch arm: "aarch64"
 
-  version "6.5.1"
-  sha256 arm: "2e0497721ee0090365422ab6996485ca237a402ed1554e2323f25763a50d9662"
+  version "6.6.0-beta01"
+  sha256 arm: "e83f41a6f7f630f346559c0d2901dff79a98b703c10cad314d201455964a0629"
 
   on_arm do
     url "https://github.com/open-ani/animeko/releases/download/v#{version}/ani-#{version}-macos-#{arch}.dmg"
